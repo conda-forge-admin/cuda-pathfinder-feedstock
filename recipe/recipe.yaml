@@ -35,7 +35,9 @@ tests:
       imports:
         - cuda.pathfinder
       pip_check: true
-      python_version: ${{ python_min }}.*
+      python_version:
+        - ${{ python_min }}.*
+        - "*"
 
 about:
   homepage: https://nvidia.github.io/cuda-python/cuda-pathfinder/latest/
